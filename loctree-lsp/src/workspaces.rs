@@ -19,7 +19,7 @@
 //! - Common noise directories (`.git`, `target`, `node_modules`,
 //!   `dist`, `build`, `.next`, `.turbo`, `.cache`) are pruned during
 //!   the walk. They never host meaningful sub-projects and unbounded
-//!   walks of `node_modules` were the bug Monika hit on Vista.
+//!   walks of `node_modules` can stall workspace discovery.
 //!
 //! ## Wire shape
 //!
